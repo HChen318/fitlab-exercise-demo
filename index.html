@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <title>训练动作库 · FITLAB</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="exercises.js" defer></script>
+  <script src="vendor/three.min.js" defer></script>
+  <script src="assets/athlete.js" defer></script>
+  <script src="bench.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="index.html" aria-label="FITLAB 动作库"><img src="assets/mark.svg" alt=""><b>FITLAB</b></a>
+      <label class="search"><span data-icon="search"></span><input type="search" id="query" placeholder="搜索动作、肌群、器械" aria-label="搜索动作、肌群、器械" autocomplete="off"><kbd>/</kbd></label>
+      <button class="favorites" id="favorites" aria-label="我的收藏" aria-pressed="false"><span data-icon="heart"></span><span>我的收藏</span></button>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <div class="eyebrow">EXERCISE LIBRARY</div>
+        <h1>训练动作库<i></i></h1>
+        <p>按目标肌群查找动作，查看动作要领和发力部位。</p>
+      </div>
+    </div>
+    <div class="wrap content">
+      <section class="filters" aria-label="筛选动作">
+        <div id="parts"></div>
+        <div class="selectors">
+          <label><span data-icon="weight"></span><span id="gearLabel">全部器械</span><span data-icon="down"></span><select aria-label="器械" id="gear"></select></label>
+          <label><span data-icon="bars"></span><span id="levelLabel">全部难度</span><span data-icon="down"></span><select aria-label="难度" id="level"></select></label>
+        </div>
+      </section>
+      <section id="results" aria-label="动作列表" aria-live="polite"></section>
+    </div>
+  </main>
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+</body>
+</html>
